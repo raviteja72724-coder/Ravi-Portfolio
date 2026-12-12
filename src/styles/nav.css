@@ -1,0 +1,18 @@
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:var(--z-nav);padding:16px var(--page-pad-x);pointer-events:none}
+.top-bar__inner{max-width:var(--container-max);margin-inline:auto;display:flex;align-items:center;justify-content:space-between}
+.brand-mark{pointer-events:auto;display:inline-flex;align-items:center;gap:10px;padding:6px 12px 6px 6px;border:1px solid var(--dock-border);border-radius:5px;background:var(--dock-bg);backdrop-filter:blur(14px);font:.75rem var(--font-mono);letter-spacing:.02em;transition:border-color .2s}
+.brand-mark:hover{border-color:var(--accent)}.brand-monogram{width:28px;height:28px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font:500 .72rem var(--font-mono);border-radius:3px}
+.top-edition{font:.66rem var(--font-mono);letter-spacing:.12em;color:var(--muted)}
+.lamp-switch-wrap{pointer-events:auto;position:fixed;top:0;right:clamp(16px,3vw,40px);z-index:var(--z-switch);display:flex;flex-direction:column;align-items:center}
+.lamp-beam{position:fixed;top:0;right:clamp(16px,3vw,40px);width:220px;height:260px;transform:translateX(78px);background:radial-gradient(ellipse at 50% 0%,var(--lamp-cone),transparent 72%);pointer-events:none;opacity:.6;transition:opacity .4s,transform .4s}
+.lamp-btn{appearance:none;border:0;background:transparent;padding:0;display:flex;flex-direction:column;align-items:center;touch-action:none;user-select:none;cursor:grab}
+.lamp-btn:active{cursor:grabbing}.lamp-svg{width:58px;height:102px;overflow:visible;color:var(--ink)}
+.lamp-shade{fill:var(--surface);stroke:var(--line-strong);stroke-width:1.25}.lamp-bulb{fill:var(--accent)}[data-theme="light"] .lamp-bulb{fill:#e8a43e}
+.lamp-cord-line{stroke:var(--line-strong);stroke-width:1.4}.lamp-knob{fill:var(--accent);stroke:var(--bg);stroke-width:1.2}
+.lamp-state-label{position:absolute;top:20px;right:62px;font:.65rem var(--font-mono);color:var(--muted);white-space:nowrap;opacity:0;transition:opacity .2s}
+.lamp-btn:hover .lamp-state-label,.lamp-btn:focus-visible .lamp-state-label,.lamp-btn.is-pulling .lamp-state-label{opacity:1}
+.dock-nav{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:var(--z-nav);display:flex;align-items:flex-end;gap:3px;padding:6px 8px;border-radius:14px;background:var(--dock-bg);border:1px solid var(--dock-border);backdrop-filter:blur(16px);box-shadow:var(--shadow-soft);max-width:calc(100vw - 24px)}
+.dock-item{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 13px;border-radius:8px;border:0;background:transparent;color:var(--muted);font:.68rem var(--font-mono);white-space:nowrap;transform-origin:center bottom;transition:color .18s,background .18s}
+.dock-item small{font-size:.58rem;color:var(--accent)}.dock-item:hover{color:var(--ink);background:var(--accent-soft)}.dock-item.is-active{color:var(--ink)}.dock-item.is-active::after{content:"";position:absolute;bottom:2px;left:50%;width:14px;height:2px;background:var(--accent);transform:translateX(-50%)}
+.dock-resume{border:1px solid var(--line-strong);margin-left:4px;color:var(--ink)}
+@media(max-width:680px){.top-bar{padding:10px 14px}.top-edition{display:none}.lamp-svg{width:48px;height:84px}.lamp-state-label{display:none}.dock-nav{gap:0;padding:4px;overflow-x:auto;scrollbar-width:none}.dock-nav::-webkit-scrollbar{display:none}.dock-item{padding:8px 8px;font-size:.62rem}.dock-item small{display:none}}

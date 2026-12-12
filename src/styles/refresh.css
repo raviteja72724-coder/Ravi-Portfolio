@@ -1,0 +1,9 @@
+/* Final editorial darkroom refresh */
+body{background-image:radial-gradient(ellipse at 78% 5%,rgba(255,113,56,.075),transparent 30rem),radial-gradient(ellipse at 6% 48%,rgba(80,112,160,.05),transparent 34rem)}
+.section-title{letter-spacing:-.04em}.hero-aperture{animation:apertureFloat 8s ease-in-out infinite}
+.hero-threads path:first-child{stroke-dasharray:8 12;animation:threadDrift 34s linear infinite}
+.project-card,.dossier-panel,.workflow-stage,.credential-item{transition:transform .35s var(--ease),border-color .3s,box-shadow .35s}
+.project-card:hover{transform:translateY(-4px)}.credential-item:hover{background:var(--surface-hover)}
+@keyframes threadDrift{to{stroke-dashoffset:-420}}
+@media(max-width:960px){.hero-aperture{animation:none}}
+@media(prefers-reduced-motion:reduce){.hero-aperture,.hero-threads path:first-child{animation:none!important}}

@@ -1,0 +1,14 @@
+#portal-opening{position:fixed;inset:0;z-index:var(--z-portal);background:#0b0c0f;color:#f5f3ee;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,3vw,40px);overflow:hidden;transition:opacity .54s var(--ease),transform .62s var(--ease)}
+#portal-opening.is-leaving{opacity:0;transform:translateY(-18px);pointer-events:none}
+.portal-backdrop{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px}
+.portal-crosshair{position:absolute;background:rgba(255,255,255,.08)}.portal-crosshair--h{left:0;right:0;top:50%;height:1px}.portal-crosshair--v{top:0;bottom:0;left:50%;width:1px}
+.portal-top,.portal-bottom{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.portal-brand{display:flex;align-items:center;gap:12px}.portal-monogram{display:grid;place-items:center;width:38px;height:38px;border:1px solid #ffffff44;font:.78rem var(--font-mono)}
+.portal-brand-text strong,.portal-edition span{display:block;font:.85rem var(--font-sans)}.portal-brand-text small,.portal-edition small{display:block;font:.68rem var(--font-mono);color:#a0a7b3;margin-top:2px}.portal-edition{text-align:right}
+.portal-center{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}
+.portal-aperture{color:#f5f3ee}.portal-status{font:.74rem var(--font-mono);letter-spacing:.06em;color:#a0a7b3}
+.portal-progress-meta{display:flex;align-items:baseline;gap:20px}.portal-count{font:clamp(2.4rem,5vw,3.8rem)/1 var(--font-display);color:#f5f3ee}.portal-count span{font:.9rem var(--font-mono);color:#ff7138;margin-left:4px}
+.portal-hint{font:.72rem var(--font-mono);color:#a0a7b3}.portal-hint kbd{border:1px solid #ffffff40;padding:2px 6px}
+.portal-skip{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #ffffff44;background:transparent;color:#f5f3ee;border-radius:4px;font:.74rem var(--font-mono)}
+.portal-skip:hover{border-color:#ff7138;background:rgba(255,113,56,.16)}.portal-track{position:absolute;bottom:0;left:0;right:0;height:3px;background:#ffffff18}.portal-track i{display:block;width:100%;height:100%;background:#ff7138;transform:scaleX(0);transform-origin:0 50%}
+@media(max-width:560px){.portal-hint,.portal-edition{display:none}}

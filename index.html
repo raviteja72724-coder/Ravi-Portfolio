@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0c0f" />
+    <meta name="description" content="Portfolio of Raviteja Dondapati, Java Full Stack Developer." />
+    <meta property="og:title" content="Raviteja Dondapati — Java Full Stack Developer" />
+    <meta property="og:description" content="Projects, skills, experience and contact information for Raviteja Dondapati." />
+    <title>Raviteja Dondapati — Java Full Stack Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        const saved = localStorage.getItem("raviteja-theme");
+        if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
+  </head>
+  <body class="portal-running">
+    <section id="portal-opening" aria-label="Portfolio loading sequence">
+      <div class="portal-backdrop" aria-hidden="true">
+        <div class="portal-crosshair portal-crosshair--h"></div>
+        <div class="portal-crosshair portal-crosshair--v"></div>
+      </div>
+      <div class="portal-top">
+        <div class="portal-brand">
+          <span class="portal-monogram">RD</span>
+          <div class="portal-brand-text"><strong>Raviteja Dondapati</strong><small>Java Full Stack Developer · 2026</small></div>
+        </div>
+        <div class="portal-edition"><span>Darkroom Portfolio</span><small>01 — 06</small></div>
+      </div>
+      <div class="portal-center">
+        <div class="portal-aperture" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="96" height="96" fill="none">
+            <rect x="8" y="8" width="104" height="104" stroke="currentColor" stroke-opacity=".22"/>
+            <circle cx="60" cy="60" r="42" stroke="#ff7138" stroke-width="1" stroke-dasharray="264" stroke-dashoffset="264" id="portal-ring"/>
+            <path d="M36 86V34H58C68 34 73 40 73 49C73 58 68 64 58 64H36" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M56 34H74C82 34 86 39 86 46C86 52 82 56 76 58C84 60 88 65 88 73C88 81 82 86 73 86H56" stroke="#ff7138" stroke-width="2"/>
+          </svg>
+        </div>
+        <p class="portal-status" id="portal-status" role="status" aria-live="polite">Loading typography &amp; frame</p>
+      </div>
+      <div class="portal-bottom">
+        <div class="portal-progress-meta">
+          <span class="portal-count"><b id="portal-number">00</b><span>%</span></span>
+          <span class="portal-hint">Press <kbd>Esc</kbd> to skip</span>
+        </div>
+        <button type="button" id="portal-skip" class="portal-skip"><span>Skip intro</span><kbd>[↗]</kbd></button>
+      </div>
+      <div class="portal-track"><i id="portal-bar"></i></div>
+    </section>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="app"></div>
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

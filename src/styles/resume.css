@@ -1,0 +1,12 @@
+.modal-backdrop{position:fixed;inset:0;z-index:var(--z-modal);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,30px);background:rgba(5,6,8,.82);backdrop-filter:blur(9px);opacity:0;pointer-events:none;transition:opacity .28s}
+.modal-backdrop.is-open{opacity:1;pointer-events:auto}.modal-dialog{width:min(100%,880px);max-height:94vh;overflow-y:auto;padding:clamp(17px,2.5vw,28px);background:var(--bg);border:1px solid var(--line-strong);border-radius:8px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;gap:16px}
+.modal-header{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.modal-header .keycap{color:var(--accent)}.modal-header h2{font:1.9rem var(--font-display)}
+.modal-close{padding:8px 12px;border:1px solid var(--line-strong);border-radius:4px;background:transparent;font:.65rem var(--font-mono)}.modal-close:hover{border-color:var(--accent)}
+.origami-sheet{perspective:1300px;display:flex;flex-direction:column}.origami-panel{background:#f9f6f0;color:#141311;border:1px solid rgba(20,19,17,.16);padding:clamp(13px,1.8vw,19px) clamp(17px,2.4vw,26px);transform-origin:top center;transform:rotateX(-85deg);opacity:0;transition:transform .62s var(--ease),opacity .46s}
+.modal-backdrop.is-open .origami-panel{transform:none;opacity:1}.modal-backdrop.is-open .origami-panel:nth-child(2){transition-delay:.12s}.modal-backdrop.is-open .origami-panel:nth-child(3){transition-delay:.24s}
+.origami-panel h3{font:1.8rem var(--font-display);color:#141311}.origami-panel h4{font:.65rem var(--font-mono);letter-spacing:.08em;color:#b83e25;margin-bottom:7px}
+.origami-panel p,.origami-panel li{font-size:.78rem;line-height:1.5;color:#2e2b26}.origami-panel ul{display:flex;flex-direction:column;gap:5px}
+.origami-panel__role{font:.69rem var(--font-mono);color:#b83e25}.origami-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.origami-grid{grid-template-columns:1fr}.modal-actions .btn{flex:1}}
