@@ -2,6 +2,10 @@
 
 A responsive, dark editorial-style developer portfolio built with Vite, HTML, CSS and vanilla JavaScript. Inspired by the structure and polished interactions of the supplied demo repository, with original design, content and components tailored to Raviteja.
 
+## Live Demo
+
+[Visit my portfolio](https://raviteja-portfolio-orcin.vercel.app/)
+
 ## Run locally
 
 ```bash
