@@ -1,6 +1,6 @@
 # Raviteja Dondapati | Developer Portfolio
 
-A responsive, dark editorial-style developer portfolio built with Vite, HTML, CSS and vanilla JavaScript. The visual direction takes inspiration from the structure and polished interactions of the supplied demo repository, while the design, copy, data and components are tailored to Raviteja.
+A responsive, dark editorial-style developer portfolio built with Vite, HTML, CSS and vanilla JavaScript. Inspired by the structure and polished interactions of the supplied demo repository, with original design, content and components tailored to Raviteja.
 
 ## Run locally
 
@@ -26,6 +26,6 @@ npm run preview
 
 ## Notes
 
-- The project preview panels are illustrative front-end interactions, not claims of deployed live applications.
-- Update the content in `src/data/` when your résumé, links or project status changes.
+- Project preview panels are illustrative front-end interactions, not deployed live applications.
+- Update portfolio content in `src/data/` when your résumé, links or project status changes.
 - The résumé PDF and profile image are stored in `public/assets/`.
