@@ -9,7 +9,7 @@ export function renderHero(){
   <div class="container hero-inner">
    <div class="hero-copy">
     <div class="hero-meta-row"><span class="hero-status">${hero.status}</span><span>00 / PORTFOLIO · ${profile.year}</span></div>
-    <h1 class="hero-headline"><span class="split-line">${split("Hello, I'm")}</span><span class="split-line"><em>${split("Raviteja.")}</em></span></h1>
+    <h1 class="hero-headline"><span class="split-line">${split("Hello, I'm")}</span><span class="split-line"><em>${split("Ravi Teja")}</em></span><span class="split-line"><em>${split("Dondapati")}</em></span></h1>
     <p class="hero-role" data-role="${escapeHtml(hero.role)}">${escapeHtml(hero.role)}</p>
     <p class="hero-tagline">${escapeHtml(hero.tagline)}</p>
     <div class="hero-actions"><a href="#projects" class="btn btn--primary" data-scroll-to="#projects"><span>View projects</span><span class="keycap">[↓]</span></a><button class="btn" data-action="open-resume"><span>View résumé</span><span class="keycap">[↗]</span></button></div>
