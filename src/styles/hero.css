@@ -6,7 +6,7 @@
 .hero-status{display:inline-flex;align-items:center;gap:8px;color:var(--ink);padding:5px 12px;border:1px solid var(--line-strong);border-radius:var(--pill);background:var(--surface);font:.68rem var(--font-mono)}
 .hero-status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--status-open);box-shadow:0 0 8px var(--status-open)}
 .hero-headline{font:400 clamp(3.4rem,7.7vw,7rem)/.92 var(--font-display);letter-spacing:-.04em;color:var(--ink);text-wrap:balance}
-.hero-headline .split-line{display:block;overflow:hidden;padding-bottom:.07em}.split-char{display:inline-block;opacity:0;transform:translateY(110%)}
+.hero-headline .split-line{display:block;overflow:hidden;padding-bottom:.07em}.split-char{display:inline-block;opacity:1;transform:none}
 .hero-headline.is-revealed .split-char{opacity:1;transform:none;transition:transform .65s var(--ease),opacity .65s}
 .hero-headline em{font-style:italic;color:var(--accent);text-shadow:0 0 42px var(--accent-glow)}
 .hero-role{font:.84rem var(--font-mono);color:var(--accent);min-height:1.5em;letter-spacing:.02em}
