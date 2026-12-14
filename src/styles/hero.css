@@ -32,3 +32,9 @@
 .hero-name{display:block!important;visibility:visible!important;opacity:1!important;position:relative;z-index:3;min-height:2.1em;color:var(--ink)!important;margin-block:clamp(18px,3vh,34px)}
 .hero-name .split-line{display:block;visibility:visible!important;opacity:1!important}
 .hero-name em{color:var(--accent)!important}
+
+/* Keep the full name readable in the left hero column beside the portrait. */
+.hero-name{font-size:clamp(2.8rem,5.4vw,5.6rem);line-height:.98;max-width:100%;margin-block:0}
+.hero-name .split-line{overflow:visible;overflow-wrap:normal}
+@media(max-width:960px){.hero-name{font-size:clamp(2.8rem,9vw,5rem);margin-block:0}}
+@media(max-width:600px){.hero-name{font-size:clamp(2.6rem,12vw,4.2rem)}}
