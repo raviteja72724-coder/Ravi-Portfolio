@@ -27,3 +27,8 @@
 @keyframes apertureFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @media(max-width:960px){.hero{min-height:auto;padding:105px 0 70px}.hero-copy,.hero-aperture-col{grid-column:1/-1}.hero-aperture-col{justify-content:flex-start}.hero-aperture{width:min(100%,360px);margin-top:16px;animation:none}}
 @media(max-width:600px){.hero-headline{font-size:clamp(3.3rem,15vw,5.5rem)}.hero-footnote{font-size:.52rem}.hero-aperture{width:min(88%,340px);margin-inline:auto}}
+
+/* Keep the hero name visible in the open space beside the portrait. */
+.hero-name{display:block!important;visibility:visible!important;opacity:1!important;position:relative;z-index:3;min-height:2.1em;color:var(--ink)!important;margin-block:clamp(18px,3vh,34px)}
+.hero-name .split-line{display:block;visibility:visible!important;opacity:1!important}
+.hero-name em{color:var(--accent)!important}
