@@ -1,10 +1,10 @@
 export const profile = {
-  fullName: "Raviteja Dondapati",
-  shortName: "Raviteja",
+  fullName: "Ravi Teja Dondapati",
+  shortName: "Ravi Teja Dondapati",
   monogram: "RD",
   year: "2026",
   hero: {
-    greetingLines: ["Hello, I'm", "Raviteja."],
+    greetingLines: ["Hello, I'm", "Ravi Teja Dondapati"],
     role: "Java Full Stack Developer",
     tagline: "I build practical software with Java, Spring Boot, SQL and modern frontend technologies. I enjoy connecting clean backend logic with responsive interfaces and exploring useful AI-powered applications.",
     status: "Open to opportunities",
@@ -13,8 +13,8 @@ export const profile = {
   },
   portrait: {
     src: "/assets/raviteja-profile.webp",
-    alt: "Professional portrait of Raviteja Dondapati",
-    caption: "Raviteja Dondapati · Hyderabad, Telangana",
+    alt: "Professional portrait of Ravi Teja Dondapati",
+    caption: "Ravi Teja Dondapati · Hyderabad, Telangana",
     frameLabel: "Profile / 001"
   },
   about: {
